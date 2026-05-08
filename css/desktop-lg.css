@@ -1,0 +1,132 @@
+/* primera seccion */
+.first-section {
+    display: flex;
+    justify-content: center;
+}
+
+.title {
+    margin-top: 5rem;
+}
+
+.orange-text {
+    font-size: 9.6rem;
+    line-height: 15.6rem;
+}
+
+.red-text {
+    font-size: 9.6rem;
+}
+
+.white-text {
+    font-size: 4.7rem;
+}
+
+.logos {
+    gap: 5.7rem;
+    margin-top: 4.2rem;
+}
+
+.text-caption {
+    font-size: 4.7rem;
+    padding: 0rem 10.5rem;
+    line-height: 4.9rem;
+}
+
+.title-price {
+    font-size: 4.7rem;
+
+}
+
+.card {
+    width: 28%;
+}
+
+/* Contenedor de precios*/
+.container-prices {
+    flex-direction: row;
+    align-items: stretch;
+}
+
+/* seccion de elementos */
+.fourth-section {
+    display: flex;
+    justify-content: center;
+}
+
+.logo-fire {
+    display: flex;
+    width: 35%;
+    justify-content: flex-end;
+    margin-top: -8rem;
+    /* Necesitaba que el logo rompiera un poco el borde del contenedor para seguir el diseño así que use un negativo como efecto de desbordamiento controlado.*/
+}
+
+.container-elements {
+    display: flex;
+    gap: 13rem;
+}
+
+.texts-elements {
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    width: 65%;
+}
+
+.title-elements {
+    font-size: 4.8rem;
+    font-weight: 1000;
+}
+
+.btn-start-elements {
+    width: 10rem;
+    padding-left: 0rem;
+    padding-right: 0rem;
+}
+
+/* Seccion de contacto */
+
+.fifth-section {
+    display: flex;
+    justify-content: center;
+}
+
+.container-contact {
+    display: flex;
+    flex-direction: row;
+    padding-top: 8.5rem;
+}
+
+.title-contact {
+    font-size: 4.75rem;
+}
+
+.description-contact {
+    display: block;
+    color: #A0A0A0;
+    font-size: 1.8rem;
+    line-height: 1.5;
+
+    margin-top: 2rem;
+}
+
+.description-contact strong {
+    color: #FFFFFF;
+    font-weight: 700;
+    font-size: 1.8rem;
+}
+
+.form {
+    min-width: 57.8rem;
+}
+
+.contact-start {
+    text-align: start;
+    margin-top: 6rem;
+    margin-right: 8rem;
+}
+
+.social-networks {
+    justify-content: flex-start;
+    margin-top: 1.5rem;
+}

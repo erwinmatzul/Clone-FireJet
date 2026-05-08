@@ -1,0 +1,92 @@
+
+/* header*/
+
+.headerContainer {
+    padding-right: 2.9rem;
+}
+
+.container-header-end {
+    display: flex;
+    align-items: center;
+    position: relative;
+}
+
+.input {
+    display: flex;
+    width: 16rem;
+    height: 4rem;
+    border: none;
+    border-radius: 2.2rem;
+    background-color: #32180a;
+    color: white;
+    padding: 0rem 6rem 0rem 4rem;
+    font-size: 1.7rem;
+    cursor: pointer;
+}
+
+.input:focus {
+    outline: none;
+    border: 0.1rem solid #EA580C;
+    background-color: black;
+}
+
+.input:hover{
+    border: 0.1rem solid #EA580C;
+    background-color: black;
+}
+.input::placeholder {
+    color: #7f8497;
+    font-size: 1.7rem;
+}
+
+.buttons {
+    display: flex;
+    gap: 0.4rem;
+    position: absolute;
+    right: 1rem;
+}
+
+.buttons .button {
+    border-radius: 0.4rem;
+    border: none;
+    color: #BABAB7;
+    background-color: #353a70;
+    padding: 0.4rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.iconSearch {
+    position: absolute;
+    left: 1rem;
+    top: 0.8rem;
+}
+
+/* main */
+
+/* cards*/
+
+.container-cards {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    column-gap: 7.3rem;
+    max-width: 135rem;
+}
+
+.card {
+    width: 45%;
+    align-items: flex-start;
+    text-align: start;
+}
+
+.btn-start-elements {
+    margin-right: 28rem;
+}
+
+.footer {
+ display: flex;
+ flex-direction: column;
+ align-items: center;
+}

@@ -1,0 +1,60 @@
+/* header */
+
+.iconMenu {
+    display: none;
+}
+
+.headerContainer {
+    padding-left: 2.1rem;
+}
+
+.container-header-start {
+    padding-bottom: 0.7rem;
+}
+
+.container-header-center {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    color: #E3E3E3;
+}
+
+.list-start {
+    padding-left: 3.7rem;
+}
+
+.list-end .list {
+    margin-right: 1.5rem;
+}
+
+/* lista de navegación */
+
+.container-header-center .list {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    gap: 2.4rem;
+    font-weight: 600;
+}
+
+.item-list a {
+    text-decoration: none;
+    color: #E3E3E3;
+    font-size: 1.55rem;
+}
+
+.item-list a:hover {
+    color: #eb5e1d;
+}
+
+.btn-start {
+    padding: 1.2rem 1.6rem;
+    font-size: 1.5rem;
+    font-weight: 800;
+    border-radius: 0.8rem;
+    color: white;
+    border: none;
+    background-color: #EA580C;
+    cursor: pointer;
+}
